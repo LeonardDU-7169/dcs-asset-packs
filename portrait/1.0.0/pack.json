@@ -1,0 +1,32 @@
+{
+  "schema": "dcs-pack@1",
+  "id": "portrait",
+  "name": "发型·人物",
+  "kind": "portrait",
+  "version": "1.0.0",
+  "license": {
+    "code": "original-author-authorized",
+    "text": "原创作者授权（用户 2026-11-18 声明）",
+    "attribution": "人物原创作者",
+    "source": "https://ai-portrait-gallery.pages.dev/"
+  },
+  "counts": {
+    "items": 1499,
+    "files": 4498,
+    "bytes": 5176275756
+  },
+  "index": {
+    "path": "index.json",
+    "sha256": "eb19a1aaebe0fc8df1a87cdb555827ec6183d928cc1adb60de1176fee5c62d41"
+  },
+  "checksums": {
+    "path": "checksums.txt",
+    "sha256": "c22186731812240b07419f8c83f2f9d887a48b714a8a3d7ea68a64b308fcc978"
+  },
+  "builtAt": "2026-11-23T00:47:43.367Z",
+  "builder": {
+    "name": "dcs-pack-build",
+    "version": "1.0.0",
+    "ffmpeg": "7.0.2-static"
+  }
+}

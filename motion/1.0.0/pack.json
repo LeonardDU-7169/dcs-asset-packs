@@ -1,0 +1,32 @@
+{
+  "schema": "dcs-pack@1",
+  "id": "motion",
+  "name": "运镜",
+  "kind": "motion",
+  "version": "1.0.0",
+  "license": {
+    "code": "MIT",
+    "text": "MIT License（全文见上游仓库 LICENSE）",
+    "attribution": "infinite-canvas（ZhuYichuan/infinite-canvas，MIT，Copyright (c) 2026 basketikun）",
+    "source": "https://github.com/ZhuYichuan/infinite-canvas"
+  },
+  "counts": {
+    "items": 20,
+    "files": 61,
+    "bytes": 21840722
+  },
+  "index": {
+    "path": "index.json",
+    "sha256": "6db599f9dbb30ff2586c0917deacc9a8cbb4b8d2b11bcc5b61ae2fcec8a213bb"
+  },
+  "checksums": {
+    "path": "checksums.txt",
+    "sha256": "080093cb6c1b9fa507e8abcb3f77ca777c5e8772380968368d764d4f2659f8a2"
+  },
+  "builtAt": "2026-11-23T00:47:44.603Z",
+  "builder": {
+    "name": "dcs-pack-build",
+    "version": "1.0.0",
+    "ffmpeg": "7.0.2-static"
+  }
+}
