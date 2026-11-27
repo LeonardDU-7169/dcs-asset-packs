@@ -1,0 +1,32 @@
+{
+  "schema": "dcs-pack@1",
+  "id": "pose",
+  "name": "姿态",
+  "kind": "pose",
+  "version": "1.1.0",
+  "license": {
+    "code": "original-author-authorized",
+    "text": "原创作者授权（用户 2026-11-18 声明）",
+    "attribution": "姿势原创作者",
+    "source": "https://ai-pose-gallery.pages.dev/"
+  },
+  "counts": {
+    "items": 288,
+    "files": 6045,
+    "bytes": 842449861
+  },
+  "index": {
+    "path": "index.json",
+    "sha256": "61cd04ecd007c30fff6d04941d5c7bb03653e7566906f1f58fde2b146146d6ef"
+  },
+  "checksums": {
+    "path": "checksums.txt",
+    "sha256": "8b3473711e0053d39ea464c2ef9713c5fc44a4f3c973a41f5a18f725b8b0c6ff"
+  },
+  "builtAt": "2026-11-25T05:27:18.470Z",
+  "builder": {
+    "name": "dcs-pack-build",
+    "version": "1.0.0",
+    "ffmpeg": "7.0.2-static"
+  }
+}

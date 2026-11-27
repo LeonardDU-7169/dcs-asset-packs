@@ -1,0 +1,32 @@
+{
+  "schema": "dcs-pack@1",
+  "id": "costume",
+  "name": "服装",
+  "kind": "costume",
+  "version": "1.1.0",
+  "license": {
+    "code": "original-author-authorized",
+    "text": "原创作者授权（用户 2026-11-18 声明）",
+    "attribution": "服装原创作者",
+    "source": "https://ai-costume-gallery.pages.dev/"
+  },
+  "counts": {
+    "items": 1407,
+    "files": 4222,
+    "bytes": 1476934339
+  },
+  "index": {
+    "path": "index.json",
+    "sha256": "56025fcebbc72b2bc6d2c0364592fc4e0c6b67ca6851f89bffa36c93825dc48a"
+  },
+  "checksums": {
+    "path": "checksums.txt",
+    "sha256": "b14f58338945d39af58987c65b48cdad22ef37b44a88a508086c4cc508bfe7a3"
+  },
+  "builtAt": "2026-11-25T05:29:58.479Z",
+  "builder": {
+    "name": "dcs-pack-build",
+    "version": "1.0.0",
+    "ffmpeg": "7.0.2-static"
+  }
+}
